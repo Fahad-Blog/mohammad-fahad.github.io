@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Marketing decision scientist and applied AI builder</title>
+<meta name="description" content="Marketing and GTM decision scientist building AI tools that prove whether marketing actually worked.">
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--card:#fff;--ink:#14202b;--mute:#5a6773;--line:#d9dee4;--accent:#2457c5;--band:rgba(36,87,197,.16)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f151b;--card:#18212a;--ink:#e8edf2;--mute:#98a5b1;--line:#26313b;--accent:#7aa7ff;--band:rgba(122,167,255,.2)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f151b;--card:#18212a;--ink:#e8edf2;--mute:#98a5b1;--line:#26313b;--accent:#7aa7ff;--band:rgba(122,167,255,.2)}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem 4rem}
+h1,h2,h3{font-family:Palatino,"Palatino Linotype",Georgia,serif;line-height:1.2;font-weight:600}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);margin:2.5rem 0 1rem}
+h2{font-size:1.5rem;margin:3.5rem 0 .5rem}
+h3{font-size:1.15rem;margin:0 0 .25rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:20}
+.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;font-size:.95rem}
+.top nav a{color:var(--ink);text-decoration:none}.top nav a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-block;padding:.55rem 1rem;border:1px solid var(--accent);border-radius:6px;background:none;text-decoration:none;font-weight:600;color:var(--accent)}
+.btn.fill{background:var(--accent);color:var(--bg)}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.lead{font-size:1.15rem;color:var(--mute);max-width:36rem}
+.band{width:100%;height:auto;margin:1.5rem 0 .25rem}.band .area{fill:var(--band)}.band .line{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round}
+.cap,.meta{font-size:.92rem;color:var(--mute);margin:0}
+.glance{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin:1.5rem 0;padding:1rem 0;border-block:1px solid var(--line)}
+.glance b{display:block;font:600 1.5rem Palatino,Georgia,serif}.glance span{color:var(--mute);font-size:.92rem}
+.hint{color:var(--mute);font-style:italic}
+/* journey */
+.route{position:relative;margin:1.5rem 0 1.5rem 1.5rem;border-left:2px solid var(--line)}
+.fill{position:absolute;left:-2px;top:0;width:2px;height:0;background:var(--accent)}
+.hero{position:absolute;left:-1.5rem;top:-.95rem;width:3rem;pointer-events:none;z-index:3;will-change:transform}
+.hero svg{display:block;width:100%;transition:transform .3s;transform:rotate(-8deg)}
+@media(prefers-reduced-motion:no-preference){.hero svg{animation:bob 2.4s ease-in-out infinite}}
+@keyframes bob{50%{translate:0 -3px}}
+.hero .cape{fill:var(--accent);opacity:.55}.hero .body{fill:var(--accent)}.hero .head{fill:var(--ink)}.hero .mask{fill:var(--bg)}.hero .leg{stroke:var(--accent);stroke-width:4;stroke-linecap:round}.hero .em{fill:var(--bg);font:700 11px Georgia,serif}
+.stop{position:relative;padding:0 0 1.75rem 2.25rem}
+.stop::before{content:"";position:absolute;left:-.45rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.stop.on::before{background:var(--accent)}
+.stop .when{font-size:.92rem;color:var(--mute)}
+.quip{display:none;margin:.25rem 0;font-family:Palatino,Georgia,serif;font-style:italic;color:var(--accent)}.stop.on .quip{display:block}
+details{border-top:1px solid var(--line);padding:.5rem 0}
+summary{cursor:pointer;font-weight:600}
+details ul{margin:.5rem 0 .25rem;padding-left:1.1rem}
+/* tools */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.chips button{padding:.3rem .85rem;border:1px solid var(--line);border-radius:99px;background:none}
+.chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.tool{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tool li{padding:.25rem .75rem;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+/* method */
+.qs{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.qs button{padding:.45rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--card);text-align:left}
+.qs button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+#steps{padding-left:1.25rem}#steps li{padding:.4rem 0}
+.quote{margin:1.5rem 0;padding-left:1rem;border-left:3px solid var(--accent);font:1.2rem Palatino,Georgia,serif}
+.pair{display:grid;gap:.5rem 2rem;grid-template-columns:1fr;padding:1rem 0;border-top:1px solid var(--line)}
+@media(min-width:40rem){.pair{grid-template-columns:1fr 1fr}}.pair p{margin:0}.pair .k{font-weight:600}
+/* gallery */
+.grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr))}
+.tile{aspect-ratio:4/3;border:1px solid var(--line);border-radius:10px;padding:0;overflow:hidden;background:var(--card);position:relative}
+.tile img,.tile .ph{width:100%;height:100%;object-fit:cover;display:grid;place-items:center;color:var(--mute);font-size:.9rem;padding:.5rem;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 25%,var(--bg)),var(--bg))}
+.tile:hover{border-color:var(--accent)}
+dialog{max-width:min(92vw,34rem);border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:1rem}
+dialog::backdrop{background:rgba(0,0,0,.6)}dialog .box>*{width:100%;max-height:60vh;border-radius:8px}
+footer{margin-top:4rem;padding-top:1.25rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--mute)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem;z-index:30}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <strong>Your Name</strong>
+  <nav aria-label="Main"><a href="#journey">Journey</a><a href="#what">What I do</a><a href="#method">How I think</a><a href="#projects">Projects</a><a href="#outside">Outside work</a><a href="#contact">Contact</a></nav>
+  <button class="btn" id="theme" type="button">Light or dark</button>
+</header>
+<main id="main">
+<h1>I make marketing measurement trustworthy and usable: experiments, calibrated MMM, and AI agents that answer budget questions with the uncertainty attached.</h1>
+<p class="lead">Senior data analyst in marketing analytics, moving into decision science and applied AI.</p>
+<div class="cta"><button class="btn fill" id="tour" type="button">Take a tour</button><a class="btn" href="#contact">Get in touch</a></div>
+<svg class="band" viewBox="0 0 640 130" role="img" aria-label="A forecast line with a shaded uncertainty band that widens over time"><polygon class="area" points="0,87 120,76 240,59 360,47 480,35 640,14 640,62 480,65 360,73 240,81 120,94 0,103"/><polyline class="line" points="0,95 120,85 240,70 360,60 480,50 640,38"/></svg>
+<p class="cap">A forecast is only useful with its uncertainty attached.</p>
+<div class="glance"><div><b>3 years</b><span>in marketing analytics and data science</span></div><div><b>MSc</b><span>Data Science and AI, in progress</span></div><div><b>[Add]</b><span>one measurable result</span></div></div>
+
+<h2 id="journey">Journey</h2>
+<p>Follow the hero down the route, or press Take a tour. Open a stop for the detail.</p>
+<!-- TODO: fill years, titles and one measurable result per stop. No employer-confidential figures. -->
+<div class="route" id="route">
+  <div class="fill"></div>
+  <div class="hero" id="hero" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="cape" d="M26 18 Q8 10 2 4 Q6 20 4 34 Q18 28 30 24z"/><path class="leg" d="M26 22 L10 26 M26 25 L12 33"/><rect class="body" x="24" y="13" width="27" height="13" rx="6.5"/><circle class="head" cx="55" cy="16" r="7"/><rect class="mask" x="52" y="13" width="9" height="4" rx="2"/><text class="em" x="35" y="24">σ</text></svg></div>
+  <section class="stop"><span class="when">[Years]</span><h3>Marketing intelligence, Deloitte</h3><p>Supported a marketing intelligence team.</p><p class="quip">Can this insight change a decision?</p><details><summary>What I worked on</summary><ul><li class="hint">Add two or three projects and one result.</li></ul></details></section>
+  <section class="stop"><span class="when">[Year] to now</span><h3>Senior Data Analyst, MongoDB</h3><p>Analytics and Data Science team, supporting marketing analytics.</p><p class="quip">Can this number survive a decision?</p><details><summary>What I worked on</summary><ul><li>Revenue forecasting</li><li>Customer journey modelling and experiments for incremental impact</li><li>Marketing attribution and campaign analysis</li><li>Tableau and Claude-built dashboards</li></ul></details></section>
+  <section class="stop"><span class="when">[Year] to [Year]</span><h3>MSc in Data Science and AI</h3><p>Finance vertical, agentic AI focus.</p><p class="quip">Can I prove it, not just build it?</p><details><summary>Projects</summary><ul><li>Fraud-detection ML project</li><li>NLP projects</li><li>Data engineering with Spark</li></ul></details></section>
+  <section class="stop"><span class="when">Next</span><h3>Decision scientist, applied AI</h3><p>A team where marketing and finance both trust the measurement.</p><p class="quip">Let’s make the numbers hold up.</p><details><summary>What I am building</summary><ul><li>Measurement Copilot, calibrated MMM and agent evals</li><li>An uplift model with drift monitoring</li></ul></details></section>
+</div>
+
+<h2 id="what">What I do</h2>
+<div class="pair"><p class="k">Budgets follow last-touch credit.</p><p>Attribution compared against experiments, so credit matches what marketing caused.</p></div>
+<div class="pair"><p class="k">Nobody can say whether a campaign caused the lift.</p><p>Experiment design with holdouts and power checks, reported as ranges.</p></div>
+<div class="pair"><p class="k">Forecasts miss without warning.</p><p>Revenue forecasts with backtests and honest uncertainty.</p></div>
+<div class="pair"><p class="k">Dashboards show numbers, not decisions.</p><p>Tableau and Claude-built dashboards on governed metric definitions.</p></div>
+<h3 style="margin-top:1.5rem">Toolkit</h3>
+<div class="chips" role="group" aria-label="Filter toolkit"><button type="button" data-c="all" aria-pressed="true">All</button><button type="button" data-c="m" aria-pressed="false">Measurement</button><button type="button" data-c="d" aria-pressed="false">Data</button><button type="button" data-c="b" aria-pressed="false">BI</button><button type="button" data-c="a" aria-pressed="false">AI</button></div>
+<ul class="tool"><li data-c="m">Attribution</li><li data-c="m">Experiment design</li><li data-c="m">Forecasting</li><li data-c="d">SQL</li><li data-c="d">Python</li><li data-c="d">Snowflake</li><li data-c="d">BigQuery</li><li data-c="d">Redshift and S3 basics</li><li data-c="d">Spark basics</li><li data-c="b">Tableau</li><li data-c="b">Power BI</li><li data-c="b">Mixpanel</li><li data-c="b">Excel and Sheets</li><li data-c="a">Claude</li><li data-c="a">Glean</li></ul>
+
+<h2 id="method">How I think</h2>
+<p>AI speeds up the build. I own the question, the definition and the check. Pick a question to see the five steps.</p>
+<div class="qs" id="qs"><button type="button" aria-pressed="true">Did the campaign work?</button><button type="button" aria-pressed="false">Why did pipeline drop in one region?</button><button type="button" aria-pressed="false">Can I trust this dashboard number?</button></div>
+<ol id="steps"></ol>
+<p class="quote">A model that runs without errors can still be wrong.</p>
+
+<h2 id="projects">Projects</h2>
+<!-- TODO: replace with real projects and links as you ship. Public or simulated data only. -->
+<details><summary>Measurement Copilot</summary><p>An agent that answers budget questions from calibrated MMM output, with ranges, assumptions and tested answers.</p><p class="meta">Python, PyMC-Marketing, SQL, LLM evals. In progress.</p><p><a href="case-study-template.html">Case study</a> · <a href="#">Repository</a> · <a href="#">Demo</a></p></details>
+<details><summary>When MMM and experiments disagree</summary><p>Calibrating a Bayesian marketing mix model with lift tests, and checking it recovers a known true effect.</p><p class="meta">Python, PyMC-Marketing, simulated data. Planned.</p><p><a href="#">Case study</a> · <a href="#">Repository</a></p></details>
+<details><summary>Uplift model in production</summary><p>An uplift or CLV model deployed as an API with experiment tracking and drift alerts.</p><p class="meta">FastAPI, Docker, AWS, MLflow, Evidently. Planned.</p><p><a href="#">Case study</a> · <a href="#">Repository</a></p></details>
+
+<h2 id="outside">Outside work</h2>
+<p>Away from the screen is where I reset. Tap a tile to see it bigger.</p>
+<!-- TODO: replace each <div class="ph"> with <img src="assets/gallery/name.jpg" alt="describe the photo"> and update data-cap. -->
+<div class="grid">
+  <button class="tile" type="button" data-cap="Travel: add the place and year"><div class="ph">Travel</div></button>
+  <button class="tile" type="button" data-cap="Adventure: add the activity and place"><div class="ph">Adventure</div></button>
+  <button class="tile" type="button" data-cap="Food: add the dish or place"><div class="ph">Food</div></button>
+  <button class="tile" type="button" data-cap="Weekend project: add what you built"><div class="ph">Weekend project</div></button>
+  <button class="tile" type="button" data-cap="Community: add the meetup or session"><div class="ph">Community</div></button>
+  <button class="tile" type="button" data-cap="Learning: add the book or course"><div class="ph">Learning</div></button>
+</div>
+<dialog id="dlg"><div class="box"></div><p></p><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<h2 id="contact">Contact</h2>
+<p>I am open to decision science and applied AI roles. I also review resumes and mentor on <a href="https://topmate.io/your-handle">Topmate</a>.</p>
+<div class="cta"><a class="btn fill" href="mailto:you@example.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/your-handle">LinkedIn</a><a class="btn" href="https://github.com/your-handle">GitHub</a><a class="btn" href="assets/resume.pdf">Resume (PDF)</a></div>
+</main>
+<footer>Hand-built with plain HTML, CSS and a little JavaScript on GitHub Pages. All project data is public or simulated.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=$('#route'),H=$('#hero'),F=$('.fill'),S=$$('.stop');let last=scrollY,idle;
+function frame(){
+  const y=Math.max(0,Math.min(R.offsetHeight-8,innerHeight*.45-R.getBoundingClientRect().top));
+  H.style.transform=`translate(${RM?0:Math.sin(y/80)*5}px,${y}px)`;F.style.height=y+'px';
+  S.forEach(s=>s.classList.toggle('on',s.offsetTop<=y+12));
+  $('#bar').style.width=(scrollY/Math.max(1,document.body.scrollHeight-innerHeight)*100)+'%';
+  const dir=scrollY>=last?1:-1,v=H.firstElementChild;last=scrollY;
+  v.style.transform=`rotate(${RM?-8:dir*80}deg)`;clearTimeout(idle);idle=setTimeout(()=>v.style.transform='rotate(-8deg)',160);
+}
+addEventListener('scroll',frame,{passive:true});addEventListener('resize',frame);frame();
+let tour=false;const tb=$('#tour');
+const stopTour=()=>{tour=false;tb.textContent='Take a tour'};
+tb.onclick=async()=>{if(tour)return stopTour();tour=true;tb.textContent='Stop tour';
+  for(const s of S){if(!tour)break;s.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});await new Promise(r=>setTimeout(r,2400))}stopTour()};
+['wheel','touchstart','keydown'].forEach(e=>addEventListener(e,()=>{if(tour)stopTour()},{passive:true}));
+$$('.chips button').forEach(b=>b.onclick=()=>{$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $$('.tool li').forEach(li=>li.hidden=!(b.dataset.c==='all'||li.dataset.c===b.dataset.c))});
+const T=['Ask the decision','Define the metric','Build under a spec','Prove it','Watch it'];
+const Q=[["Keep, cut or scale the spend?","Incremental conversions, not clicks.","Claude drafts the holdout analysis from my written spec.","Test on simulated data where the true effect is known.","Alert if the measured lift drifts after launch."],
+["Fix a real problem or accept normal variation?","Qualified pipeline, one definition across regions.","Claude drafts the drill-down queries; I review every line.","Reconcile to source tables before explaining anything.","Add a regional anomaly alert."],
+["Which meeting does this number feed?","Put the definition on the dashboard itself.","Claude drafts the checks; I own the thresholds.","Reconcile to the source and log every difference.","Show a freshness and quality flag on the tile."]];
+function steps(i){$('#steps').innerHTML=Q[i].map((t,k)=>`<li><strong>${T[k]}.</strong> ${t}</li>`).join('')}
+$$('#qs button').forEach((b,i)=>b.onclick=()=>{$$('#qs button').forEach(x=>x.setAttribute('aria-pressed',x===b));steps(i)});steps(0);
+const D=$('#dlg');$$('.tile').forEach(t=>t.onclick=()=>{D.querySelector('.box').replaceChildren(t.firstElementChild.cloneNode(true));D.querySelector('p').textContent=t.dataset.cap;D.showModal()});
+D.onclick=e=>{if(e.target===D)D.close()};
+$('#theme').onclick=()=>{const d=document.documentElement,dark=(d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';d.dataset.theme=dark?'light':'dark'};
+</script>
+</body>
+</html>
